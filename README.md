@@ -6,12 +6,16 @@
 基于开源 [HearthSim/HSTracker](https://github.com/HearthSim/HSTracker) 改造，参考 [z2z63/hearthstone_skipper](https://github.com/z2z63/hearthstone_skipper) 的连接处理思路。  
 Built on top of the open-source [HearthSim/HSTracker](https://github.com/HearthSim/HSTracker), with the reconnect idea inspired by [z2z63/hearthstone_skipper](https://github.com/z2z63/hearthstone_skipper).
 
-![炉石传说酒馆战棋第 14 赛季](assets/battlegrounds-season-14.png)
+[![炉石传说酒馆战棋 S15 赛季](https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/9UY2AMOGMICZ1794435231722.jpg)](https://hearthstone.blizzard.com/en-us/news/24315645/patch-372-is-now-live-battlegrounds-season-15-new-event-and-more)
 
-- **当前版本 / Current version:** 2.9 / 2901
-- **构建号 / Build:** 2901
-- **游戏适配目标 / Hearthstone target:** 37.2.0（完整实战兼容性待反馈 / full live compatibility pending）
-- **Release 附件 / Release asset:** `Hymac.HDT-2.9.dmg`
+- **当前版本 / Current version:** [3.0 / 3006](../../releases/tag/v3.0)
+- **构建号 / Build:** 3006
+- **游戏适配版本 / Hearthstone target:** 37.2.258741
+- **Release 附件 / Release asset:** `Hymac.HDT-3.0.dmg`
+
+> **使用前请先下载安装并启动 Clash Verge Rev。** [下载与安装](https://www.clashverge.dev/install.html) · [配置说明](#clash-设置)
+>
+> **Install and start Clash Verge Rev before use.** [Download and install](https://www.clashverge.dev/install.html) · [Setup](#clash-setup)
 
 > [!CAUTION]
 > **🔴 安装或升级后必须检查覆盖层权限**
@@ -113,7 +117,7 @@ Built on top of the open-source [HearthSim/HSTracker](https://github.com/HearthS
 到 **[Releases](../../releases)** 下载：
 
 ```text
-Hymac.HDT-2.9.dmg
+Hymac.HDT-3.0.dmg
 ```
 
 ### 首次安装
@@ -124,7 +128,7 @@ Hymac.HDT-2.9.dmg
 4. 只有当 macOS 拦截右键打开、无法打开这个 `.command` 文件、或运行后没有显示“完成”时，才把下面的终端命令作为**排障备用**（不要每次安装都手动输入）：
 
 ```bash
-bash "/Volumes/Hymac HDT 2.9/① 本地重签（安装后跑一次）.command"
+bash "/Volumes/Hymac HDT 3.0/① 本地重签（安装后跑一次）.command"
 ```
 
 5. 如果终端提示找不到文件，先运行 `ls /Volumes`，确认 DMG 挂载出来的名字，再替换上面命令里的卷名。
@@ -149,7 +153,7 @@ bash "/Volumes/Hymac HDT 2.9/① 本地重签（安装后跑一次）.command"
 6. 只有当 macOS 拦截右键打开、无法打开这个 `.command` 文件、或运行后没有显示“完成”时，才把下面的终端命令作为**排障备用**：
 
 ```bash
-bash "/Volumes/Hymac HDT 2.9/① 本地重签（安装后跑一次）.command"
+bash "/Volumes/Hymac HDT 3.0/① 本地重签（安装后跑一次）.command"
 ```
 
 7. 进入“系统设置 → 隐私与安全性 → 屏幕与系统音频录制”，重新确认 `Hymac自用HDT` 的开关已经打开。
@@ -179,7 +183,7 @@ Clash 在这里只是本地连接管理工具；追踪、胜率和阵容功能�
 
 2.3 继续读取 macOS 本机已经建立的 Hearthstone TCP 连接，再与 Clash 中的纯 IP TCP + TUN 连接完整对应，因此不依赖固定游戏端口，也不会把带域名的战网连接当作拔线目标。进入实际对局后如果首次未匹配到，系统会在约 3 秒内自动重试，并提示下一步操作。
 
-点红色「拔线」按钮旁边的齿轮，可以查看当前 Clash 状态（2.9 中该窗口标题为「Hymac HDT 设置 · 版本 2.9（构建 2901）」）：
+点红色「拔线」按钮旁边的齿轮，可以查看当前 Clash 状态（设置窗口会显示当前版本和构建号）：
 
 ```text
 Clash: 已连接
@@ -297,7 +301,7 @@ Version 2.7 and 2.7.1 were the previously released public versions; 2.6 and earl
 Open **[Releases](../../releases)** and download:
 
 ```text
-Hymac.HDT-2.9.dmg
+Hymac.HDT-3.0.dmg
 ```
 
 ### First-Time Installation
@@ -308,7 +312,7 @@ Hymac.HDT-2.9.dmg
 4. Only if macOS blocks right-click-open, the `.command` file cannot be opened, or it does not report completion, use this Terminal command as a **fallback / troubleshooting step** (do not type it manually on every install):
 
 ```bash
-bash "/Volumes/Hymac HDT 2.9/① 本地重签（安装后跑一次）.command"
+bash "/Volumes/Hymac HDT 3.0/① 本地重签（安装后跑一次）.command"
 ```
 
 5. If Terminal says the file cannot be found, run `ls /Volumes`, check the mounted DMG name, and replace the volume name in the command above.
@@ -333,7 +337,7 @@ You do not need to manually delete the old app:
 6. Only if macOS blocks right-click-open, cannot open the `.command` file, or it does not report completion, use this Terminal fallback:
 
 ```bash
-bash "/Volumes/Hymac HDT 2.9/① 本地重签（安装后跑一次）.command"
+bash "/Volumes/Hymac HDT 3.0/① 本地重签（安装后跑一次）.command"
 ```
 
 7. Open System Settings → Privacy & Security → Screen & System Audio Recording and verify that `Hymac自用HDT` is enabled.
@@ -363,7 +367,7 @@ Hymac HDT does not turn off Wi-Fi and does not disconnect the whole Mac. It read
 
 Version 2.3 continues to read the established local Hearthstone TCP connection and exactly matches it to the corresponding pure-IP TCP + TUN connection in Clash. It does not rely on a fixed game port and does not select Battle.net domain connections. If the first match is unavailable during an actual game, it retries automatically for about three seconds and shows the next step.
 
-Click the gear button next to the red reconnect button to check Clash status (in 2.9 this window is titled "Hymac HDT 设置 · 版本 2.9（构建 2901）"):
+Click the gear button next to the red reconnect button to check Clash status (the settings window shows the installed version and build):
 
 ```text
 Clash: Connected
