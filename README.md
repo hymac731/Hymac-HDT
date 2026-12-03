@@ -3,9 +3,6 @@
 > macOS 炉石传说酒馆战棋追踪器 + 一键重连工具。  
 > A personal macOS Hearthstone Battlegrounds tracker with a one-click reconnect helper.
 
-基于开源 [HearthSim/HSTracker](https://github.com/HearthSim/HSTracker) 改造，参考 [z2z63/hearthstone_skipper](https://github.com/z2z63/hearthstone_skipper) 的连接处理思路。  
-Built on top of the open-source [HearthSim/HSTracker](https://github.com/HearthSim/HSTracker), with the reconnect idea inspired by [z2z63/hearthstone_skipper](https://github.com/z2z63/hearthstone_skipper).
-
 [![炉石传说酒馆战棋 S15 赛季](https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/9UY2AMOGMICZ1794435231722.jpg)](https://hearthstone.blizzard.com/en-us/news/24315645/patch-372-is-now-live-battlegrounds-season-15-new-event-and-more)
 
 - **当前版本 / Current version:** [3.0 / 3006](../../releases/tag/v3.0)
